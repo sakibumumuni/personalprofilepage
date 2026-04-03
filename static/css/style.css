@@ -1,0 +1,122 @@
+/*Page Container*/
+.container
+       {
+        min-height: 100vh;
+        width:100%;
+        max-width: 1200px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        padding:30px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        gap:20px ;
+        background-color: lightblue;
+        justify-content: center;
+        background-image: url();
+        margin: 0 auto;
+        }
+/* Body Styling*/
+body
+    {
+        margin: 0;
+        padding: 0;
+        background-color: #f0f0f0;
+     }
+/*Name Styling*/
+.name
+    {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     }
+/* Bio (About Me)*/            
+.biography
+        {
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+        padding: 20px;
+        color: black;
+        text-align: left;
+        border-radius: 50px;
+        object-fit: contain;
+        width: 400px;
+        margin: 30px;
+        background-color: gainsboro;
+        }
+/*Hobbies*/
+.hobbies
+       {
+        text-align: left;
+        padding: 20px;
+        color: black;
+        border-radius: 50px;
+        object-fit: contain;
+        width: 400px;
+        margin: 20px;
+        background-color: gainsboro ;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        }
+/*Profile Picture*/
+img
+   {
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border: 3px solid #333;
+        display: block;
+        margin: 10px auto;    
+        }
+/* First Hobby Styling*/
+.first-hobby
+        {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        background-color: white;
+        border-radius: 50px;
+        }
+/* Secong Hobby Styling*/
+.second-hobby
+     {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        background-color: white;
+        border-radius: 50%;
+     }
+/*Last Hobby Styling*/
+.last-hobby
+       {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        background-color: white;
+        border-radius: 50%;
+        object-fit: contain;
+        }
+/*Contact Styling (LinkedIn)*/
+.contact
+        {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        background: gainsboro;
+        border-radius: 50%;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        transform: translateY(-2px);
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+/*Footer*/
+footer {
+        text-align: center;
+        padding: 20px;
+        color: #555;
+        }
+/*Hover Effect*/
+.contact:hover 
+        {
+        transform: translateY(-4px);
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+        }
+
+
+
+            
